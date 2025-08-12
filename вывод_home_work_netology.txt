@@ -1,0 +1,11 @@
+"C:\Users\Lenovo\OneDrive\Рабочий стол\WEB SCRABING\.venv\Scripts\python.exe" "C:\Users\Lenovo\OneDrive\Рабочий стол\WEB SCRABING\home_work_netology.py" 
+Найдено совпадение по ключам: матрица, грейд
+Дата: 2025-08-12
+Статья: Матрица компетенций: Как IT-компании оценивают ваш грейд (и почему ваши hard skills — это только половина дела)
+Ссылка: https://habr.com/ru/articles/936184/
+---
+Найдено совпадение по ключам: Google
+Дата: 2025-08-11
+Статья: 10 лучших альтернатив Google в 2025 году
+Ссылка: https://habr.com/ru/articles/936166/
+---
